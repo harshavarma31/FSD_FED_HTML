@@ -1,0 +1,70 @@
+/* group of webpage */
+body{
+    margin: 0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+/* header section*/
+header{
+    background-color: bisque;
+    text-align: center;
+    padding: 20px;
+
+}
+header h1{
+    margin: 0;
+    font-size: 24px;
+}
+/* navigation*/
+nav{
+    background-color: rgb(59, 38, 12);
+    text-align: center;
+    padding: 12px;
+
+}
+nav a{
+    margin: 0 10px;
+    background-color: rgb(220, 245, 222);
+    text-decoration: wavy;
+    font-size: 12px;
+}
+main{
+    padding: 15px;
+}
+/*about the college*/
+section{
+    background-color: burlywood;
+    padding: 15px;
+    margin-bottom: 5px;
+    
+}
+article{
+    background-color: coral;
+    padding: 15px;
+    margin-bottom: 5px;
+
+}
+aside{
+    background-color: aquamarine;
+    padding: 15px;
+    margin-bottom: 5px;
+    
+}
+h2{
+    font-size: 18px;
+    margin-top: 0;
+}
+p{
+    font-size: 12px;
+}
+footer{
+    background-color: bisque;
+    text-align: center;
+    padding: 10px;
+}
+footer p{
+    margin: 0;
+    font-size: 12px;
+    font-style: italic;
+}
